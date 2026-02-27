@@ -21,4 +21,4 @@ Hi! I'm **Jeyapranov**, an aspiring VLSI Engineer. I enjoy solving problems at t
 | **Analog PUF** | GPDK-180nm | ✅ Completed |
 
 ---
-**[📥 Download Bitstream (Resume)](./Jeyapranov_Resume.pdf)**
+**[📥 Download Bitstream (Resume)](Jeyapranov_Resume.pdf)**

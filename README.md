@@ -8,7 +8,7 @@ Hi! I'm **Jeyapranov**, an aspiring VLSI Engineer. I enjoy solving problems at t
 * **Output:** Functional Silicon & Bitstreams.
 
 ### ⚡ Technology Node
-* **Languages:** `Verilog` `Python` `C`
+* **Languages:** `Verilog` `Python`
 * **EDA Tools:** `Cadence Virtuoso` `Vivado` `OpenLane` `Qflow`
 * **Hardware:** `Zynq ZC702` `Zynq FPGA`
 

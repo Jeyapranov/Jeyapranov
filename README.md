@@ -8,9 +8,10 @@ Hi! I'm **Jeyapranov**, an aspiring VLSI Engineer. I enjoy solving problems at t
 * **Output:** Functional Silicon & Bitstreams.
 
 ### ⚡ Technology Node
-* **Languages:** `Verilog` `Python`
-* **EDA Tools:** `Cadence Virtuoso` `Vivado` `OpenLane` `Qflow`
-* **Hardware:** `Zynq ZC702` `Zynq FPGA`
+* **Languages:** `Verilog HDL` `Python` `bash CLI`
+* **EDA Tools:** `Cadence Virtuoso` `AMD Vivado` `OpenLane` `Qflow` `esim`
+* **Design Methodologies:** `Digital Asic Design` `CMOS IC Design` `Full Custom Analog Design`
+* **Hardware:** `Zynq ZC702 FPGA`
 
 ### 🚀 IP Cores (Projects)
 | Project Name | Technology | Status |
